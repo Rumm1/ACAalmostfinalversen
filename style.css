@@ -1,0 +1,1052 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+/* Common Components */
+.aca-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.aca-section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    color: #3C3B6E;
+    position: relative;
+    padding-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.aca-section-title:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #3C3B6E, #B22234);
+    border-radius: 2px;
+}
+
+.aca-btn {
+    display: inline-block;
+    background: #B22234;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.aca-btn:hover {
+    background: #9e1c2d;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(178, 34, 52, 0.3);
+}
+
+/* Header & Navigation */
+.aca-header, .aca-contact-nav {
+    background: linear-gradient(135deg, #3C3B6E 0%, #2A2A5E 100%);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.aca-header-content, .aca-contact-nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aca-logo, .aca-contact-nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.aca-logo h1, .aca-contact-nav-logo-text h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+}
+
+.aca-logo p, .aca-contact-nav-logo-text p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.aca-nav ul, .aca-contact-nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.aca-nav ul li, .aca-contact-nav-menu li {
+    margin-left: 20px;
+}
+
+.aca-nav ul li a, .aca-contact-nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.aca-nav ul li a:hover,
+.aca-nav ul li a.aca-active,
+.aca-contact-nav-menu a:hover,
+.aca-contact-nav-menu a.aca-contact-active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.aca-university-logo, .aca-contact-university-logo {
+    height: 40px;
+    margin-left: 20px;
+    border-radius: 12px;
+    border: 2px solid #3C3B6E;
+    object-fit: cover;
+}
+
+.aca-contact-nav-logo-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #3C3B6E 0%, #2A2A5E 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    margin-right: 12px;
+    border: 2px solid #B22234;
+    object-fit: cover;
+}
+
+/* Hero Sections */
+.aca-hero, .aca-contact-hero {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.aca-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), center/cover no-repeat;
+    height: 500px;
+}
+
+.aca-contact-hero {
+    background: linear-gradient(rgba(60, 59, 110, 0.8), rgba(178, 34, 52, 0.8)), center/cover no-repeat;
+    height: 400px;
+}
+
+.aca-contact-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.aca-hero-content, .aca-contact-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.aca-hero-content h2, .aca-contact-hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.aca-hero-content p, .aca-contact-hero p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.aca-tagline {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #f0f0f0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 20px;
+    margin-top: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Main Content Sections */
+.aca-categories, .aca-about, .aca-features, .aca-contact-main, .aca-gallery, .aca-team-section {
+    padding: 70px 0;
+    background-color: #fff;
+}
+
+.aca-about, #cultural-highlights {
+    background-color: #f5f7fa;
+}
+
+.aca-contact-form-section, .aca-contact-faq-section {
+    background: white;
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 70px;
+}
+
+/* Grid Layouts */
+.aca-categories-grid, .aca-features-grid, .aca-contact-team-grid, .aca-gallery-grid, .aca-team-grid {
+    display: grid;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.aca-categories-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.aca-features-grid, .aca-contact-faq-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.aca-contact-team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.aca-gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 200px);
+}
+
+.aca-team-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.aca-about-content, .aca-contact-location-content, .aca-footer-content, .aca-contact-footer-content {
+    display: grid;
+    gap: 40px;
+    align-items: center;
+}
+
+.aca-about-content, .aca-contact-location-content {
+    grid-template-columns: 1fr 1fr;
+}
+
+.aca-footer-content, .aca-contact-footer-content {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-bottom: 40px;
+}
+
+/* Cards */
+.aca-category-card, .aca-feature, .aca-contact-team-member, .aca-team-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.aca-category-card, .aca-team-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.aca-category-card:hover, .aca-contact-team-member:hover, .aca-team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.aca-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Content */
+.aca-card-content, .aca-team-content, .aca-contact-team-member {
+    padding: 25px;
+    position: relative;
+}
+
+.aca-card-content h4, .aca-feature h4, .aca-contact-member-name, .aca-team-content h4 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #3C3B6E;
+    font-family: 'Playfair Display', serif;
+}
+
+.aca-team-content h4 {
+    font-size: 1.3rem;
+}
+
+.aca-card-content p, .aca-feature p, .aca-contact-member-description, .aca-team-content p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.aca-card-arrow, .aca-team-member-link {
+    color: #B22234;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.aca-category-card:hover .aca-card-arrow,
+.aca-team-member-link:hover {
+    transform: translateX(5px);
+}
+
+/* Images */
+.aca-card-image, .aca-about-image, .aca-gallery-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.aca-card-image {
+    height: 200px;
+}
+
+.aca-about-image {
+    height: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.aca-gallery-item {
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.aca-card-image img, .aca-about-image img, .aca-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.aca-category-card:hover .aca-card-image img,
+.aca-gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.aca-team-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #3C3B6E;
+    margin: 25px auto 15px;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.aca-team-card:hover .aca-team-image {
+    transform: scale(1.1);
+    border-color: #B22234;
+}
+
+/* Feature Icons */
+.aca-feature-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #3C3B6E 0%, #2A2A5E 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+}
+
+/* Contact Form */
+.aca-contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.aca-contact-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.aca-contact-form-group {
+    margin-bottom: 25px;
+}
+
+.aca-contact-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #3C3B6E;
+}
+
+.aca-contact-form-input,
+.aca-contact-form-select,
+.aca-contact-form-textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+.aca-contact-form-input:focus,
+.aca-contact-form-select:focus,
+.aca-contact-form-textarea:focus {
+    outline: none;
+    border-color: #3C3B6E;
+    box-shadow: 0 0 0 3px rgba(60, 59, 110, 0.1);
+    background-color: white;
+}
+
+.aca-contact-form-textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.aca-contact-form-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.aca-contact-submit-button,
+.aca-contact-reset-button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.aca-contact-submit-button {
+    background: #B22234;
+    color: white;
+}
+
+.aca-contact-submit-button:hover {
+    background: #9e1c2d;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(178, 34, 52, 0.3);
+}
+
+.aca-contact-reset-button {
+    background: #f0f0f0;
+    color: #666;
+}
+
+.aca-contact-reset-button:hover {
+    background: #e0e0e0;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+.aca-footer, .aca-contact-footer {
+    background: linear-gradient(135deg, #1a2a6c, #3C3B6E);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.aca-footer-section, .aca-contact-footer-section {
+    margin-bottom: 20px;
+}
+
+.aca-footer-section h3, .aca-contact-footer-section h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.aca-footer-section h3:after, .aca-contact-footer-section h3:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: #B22234;
+    border-radius: 2px;
+}
+
+.aca-footer-section p, .aca-contact-footer-section p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+.aca-social {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.aca-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.aca-social a:hover {
+    background: #B22234;
+    transform: translateY(-5px);
+}
+
+.aca-team-members, .aca-contact-team-members {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.aca-team-member, .aca-contact-team-member-link {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 15px;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.3s ease;
+    color: white;
+    text-decoration: none;
+}
+
+.aca-team-member:hover, .aca-contact-team-member-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+.aca-footer-links, .aca-contact-footer-links {
+    list-style: none;
+}
+
+.aca-footer-links li, .aca-contact-footer-links li {
+    margin-bottom: 12px;
+}
+
+.aca-footer-links li a, .aca-contact-footer-links li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.aca-footer-links li a i, .aca-contact-footer-links li a i {
+    margin-right: 10px;
+    color: #B22234;
+    font-size: 0.9rem;
+}
+
+.aca-footer-links li a:hover, .aca-contact-footer-links li a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+.aca-footer-bottom, .aca-contact-footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* American Flag */
+.aca-american-flag {
+    display: inline-block;
+    height: 15px;
+    width: 25px;
+    background: linear-gradient(
+        to bottom,
+        #B22234 0%, #B22234 40%,
+        white 40%, white 70%,
+        #B22234 70%, #B22234 100%
+    );
+    position: relative;
+    margin: 0 5px;
+}
+
+.aca-american-flag:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 54%;
+    background: #3C3B6E;
+    border-bottom-right-radius: 3px;
+}
+
+.aca-american-flag:after {
+    content: '★';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    color: white;
+    font-size: 6px;
+}
+
+/* Grid Layout */
+.aca-grid-layout {
+    display: grid;
+    grid-template-areas: 
+        "header header"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
+
+.aca-grid-header {
+    grid-area: header;
+    background: linear-gradient(135deg, #3C3B6E 0%, #2A2A5E 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.aca-grid-sidebar {
+    grid-area: sidebar;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.aca-grid-main {
+    grid-area: main;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.aca-grid-footer {
+    grid-area: footer;
+    background: linear-gradient(135deg, #1a2a6c, #3C3B6E);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Gallery Caption */
+.aca-gallery-caption {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(60, 59, 110, 0.9));
+    color: white;
+    padding: 20px;
+    transition: bottom 0.3s ease;
+}
+
+.aca-gallery-item:hover .aca-gallery-caption {
+    bottom: 0;
+}
+
+/* Specific Styles */
+.aca-contact-member-role, .aca-team-role {
+    color: #B22234;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.aca-team-role {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.aca-team-email {
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    word-break: break-word;
+}
+
+#main-content {
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+#welcome-message {
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 30px;
+    background: linear-gradient(135deg, #3C3B6E 0%, #2A2A5E 100%);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#welcome-message h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+#welcome-message p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#featured-categories {
+    margin: 60px 0;
+    padding: 40px 0;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#cultural-highlights {
+    padding: 60px 0;
+    margin: 50px 0;
+    border-radius: 15px;
+}
+
+#cultural-highlights h3 {
+    text-align: center;
+    color: #3C3B6E;
+    margin-bottom: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+}
+
+#site-footer {
+    border-top: 3px solid #B22234;
+    background: linear-gradient(135deg, #1a1a4e, #3C3B6E);
+}
+
+#contact-info {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#contact-info h4 {
+    color: #B22234;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.aca-team-list {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.aca-team-list h4 {
+    color: #B22234;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Contact Specific */
+.aca-contact-intro, .aca-contact-form-description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.aca-contact-location-info {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.aca-contact-location-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    color: #3C3B6E;
+    font-family: 'Playfair Display', serif;
+}
+
+.aca-contact-map-container {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.aca-contact-location-map {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    border: none;
+}
+
+.aca-contact-faq-item {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #3C3B6E;
+    transition: all 0.3s ease;
+}
+
+.aca-contact-faq-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.aca-contact-faq-question {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #3C3B6E;
+    font-weight: 600;
+}
+
+.aca-contact-faq-answer {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Form Elements */
+.aca-contact-checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.aca-contact-form-checkbox {
+    width: auto;
+}
+
+.aca-contact-checkbox-label {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Contact Details */
+.aca-contact-location-address,
+.aca-contact-contact-details,
+.aca-contact-office-hours {
+    margin-bottom: 30px;
+}
+
+.aca-contact-location-address p {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.aca-contact-contact-details h4,
+.aca-contact-office-hours h4 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #3C3B6E;
+}
+
+.aca-contact-contact-list {
+    list-style: none;
+}
+
+.aca-contact-contact-list li {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.aca-contact-contact-list a {
+    color: #3C3B6E;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.aca-contact-contact-list a:hover {
+    color: #B22234;
+}
+
+.aca-contact-office-hours p {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.aca-contact-hours-note {
+    font-size: 0.9rem;
+    color: #999;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .aca-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .aca-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, 200px);
+    }
+}
+
+@media (max-width: 992px) {
+    .aca-about-content, .aca-contact-location-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .aca-about-image {
+        order: -1;
+        height: 250px;
+    }
+    
+    .aca-grid-layout {
+        grid-template-areas: 
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+    }
+    
+    .aca-contact-map-container {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .aca-header-content, .aca-contact-nav-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .aca-nav ul, .aca-contact-nav-menu {
+        margin-top: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .aca-nav ul li, .aca-contact-nav-menu li {
+        margin: 5px 10px;
+    }
+    
+    .aca-university-logo, .aca-contact-university-logo {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    
+    .aca-hero-content h2, .aca-contact-hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .aca-hero-content p, .aca-contact-hero p {
+        font-size: 1.1rem;
+    }
+    
+    .aca-categories-grid, .aca-team-grid, .aca-features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .aca-gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(9, 200px);
+    }
+    
+    .aca-footer-content, .aca-contact-footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .aca-team-members, .aca-contact-team-members {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .aca-footer-section, .aca-contact-footer-section {
+        text-align: center;
+    }
+    
+    .aca-footer-section h3:after, .aca-contact-footer-section h3:after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .aca-social {
+        justify-content: center;
+    }
+    
+    .aca-contact-form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .aca-contact-form-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .aca-contact-submit-button, .aca-contact-reset-button {
+        width: 200px;
+    }
+    
+    .aca-contact-form-section, .aca-contact-faq-section {
+        padding: 40px 25px;
+    }
+    
+    .aca-contact-team-grid {
+        grid-template-columns: 1fr;
+    }
+}
